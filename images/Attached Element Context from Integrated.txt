@@ -1,0 +1,45 @@
+Attached Element Context from Integrated Browser
+
+Element: img
+
+URL: http://127.0.0.1:8766/#about
+
+HTML Path: html > body > main#main > section#top.hero.section-wrap > div.hero-art > img
+
+Outer HTML:
+```html
+<img src="images/ananya-portrait.png" alt="Portrait of Ananya Kartik">
+```
+
+Dimensions:
+- top: 158px
+- left: 648px
+- width: 358px
+- height: 637px
+
+CSS:
+```css
+* { box-sizing: border-box; }
+img { display: block; max-width: 100%; }
+.hero-art img { width: 100%; height: auto; }
+
+/* Inherited */
+body { color: var(--ink); font-family: var(--body-font); line-height: 1.65 }
+
+/* Resolved values */
+box-sizing: border-box;
+color: rgb(247, 243, 255);
+display: block;
+font-family: "DM Sans", Arial, sans-serif;
+height: 637.463px;
+line-height: 26.4px;
+max-width: 100%;
+overflow-clip-margin: content-box /*UA*/;
+overflow-x: clip /*UA*/;
+overflow-y: clip /*UA*/;
+width: 358.4px;
+
+/* CSS variables */
+--body-font: "DM Sans", Arial, sans-serif;
+--ink: #f7f3ff;
+```

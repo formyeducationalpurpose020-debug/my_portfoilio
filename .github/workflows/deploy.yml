@@ -37,7 +37,7 @@ jobs:
       - name: Build site
         run: npm run build
         env:
-          VITE_BASE_PATH: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
+          VITE_BASE_PATH: /my_portfoilio/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
